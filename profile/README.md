@@ -13,13 +13,17 @@ We publish some of the tools we build for our own work.
 
 ## Canopy
 
-<a href="https://github.com/itsoltech/canopy"><img src="https://canopy.itsol.tech/assets/product/thread-1600.webp" alt="A Canopy thread showing an interactive rollout plan from Codex alongside the thread details" width="100%"></a>
+Canopy runs AI coding agents on your own computer or server. Start a task in the desktop app or your browser and review the pull request on your phone.
 
-Canopy by IT SOL is a self-hosted workspace for AI coding agents. Run Claude Code and Codex on your own computer or server and follow their work from desktop, web, or mobile.
+<a href="https://github.com/itsoltech/canopy"><img src="https://canopy.itsol.tech/assets/product/delegation-1600.webp" alt="Canopy Nightly demo showing a pull request for deployment previews and two completed side threads for API review and lifecycle checks" width="100%"></a>
 
-Canopy is free for personal and commercial use. Your model provider may charge separately for a subscription or API usage.
+While you work on your branch, Codex can add deployment previews in a separate Git worktree. In a side thread, ask Claude Code to check whether closing a pull request also removes its preview. The review appears in the original thread.
 
-[Download Canopy](https://canopy.itsol.tech/#download) · [Repository](https://github.com/itsoltech/canopy) · [Migrate from Canopy Desktop](https://canopy.itsol.tech/migrate/)
+Canopy is free for personal and commercial use. Your model provider may charge separately.
+
+[Download Canopy](https://canopy.itsol.tech/#download) · [GitHub repository](https://github.com/itsoltech/canopy) · [Watch bots handle a bug reported in Slack (32s)](https://canopy.itsol.tech/demo/)
+
+The original Canopy Desktop is no longer maintained. [Migrate to Canopy](https://canopy.itsol.tech/migrate/)
 
 ## basal-rs
 
